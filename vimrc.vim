@@ -163,7 +163,7 @@ EOF
 
 endif
 
-if has('nvim') && ! g:git_rebasing " {{{ claudecode.nvim
+if has('nvim') && get(g:, 'want_neovim_claude', 0) && ! g:git_rebasing " {{{ claudecode.nvim
   call <SID>VendoredPlug('coder/claudecode.nvim')
   " snacks.nvim is optional — enables the floating terminal. Without it the
   " plugin falls back to Neovim's built-in :terminal.
