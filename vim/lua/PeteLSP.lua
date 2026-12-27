@@ -48,9 +48,16 @@ function _get_ts_ls_config(with_vue)
         on_attach = function(client, bufnr)
             client.server_capabilities.documentFormattingProvider = false
             client.server_capabilities.documentRangeFormattingProvider = false
-            local ts_utils = require("nvim-lsp-ts-utils")
-            ts_utils.setup({})
-            ts_utils.setup_client(client)
+
+            -- NOTE:
+            -- https://github.com/jose-elias-alvarez/nvim-lsp-ts-utils was
+            -- archived in 2022 and replaced with
+            -- https://github.com/jose-elias-alvarez/typescript.nvim, but that
+            -- was then archived in 2023, as apparently by then all the
+            -- important features were supported by neovim natively.
+            -- local ts_utils = require("nvim-lsp-ts-utils")
+            -- ts_utils.setup({})
+            -- ts_utils.setup_client(client)
 
             -- TODO: DOTFILES002: set per-buffer or per-project config settings here
             vim.o.formatexpr = ""

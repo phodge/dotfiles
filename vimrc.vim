@@ -311,7 +311,9 @@ if filereadable(s:plugpath)
     call <SID>VendoredPlug('nvimtools/none-ls.nvim')
 
     " provides :TSLspImportCurrent, TSLspRenameFile, TSLspOrganize
-    call <SID>VendoredPlug('jose-elias-alvarez/nvim-lsp-ts-utils')
+    " NOTE: this got archived in 2022 and superseded by his typescript.nvim
+    " plugin, but that got archived in 2023.
+    " call <SID>VendoredPlug('jose-elias-alvarez/nvim-lsp-ts-utils')
 
     " plenary.nvim is required for the nvim-lsp-ts-utils plugin
     call <SID>VendoredPlug('nvim-lua/plenary.nvim')

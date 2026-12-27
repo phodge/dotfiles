@@ -84,6 +84,8 @@ fun! peter#LSPKeymapsFallback(flags = v:null)
 
     if &l:filetype == 'typescript' || &l:filetype == 'vue' || &l:filetype == 'typescriptreact'
       " see also https://www.reddit.com/r/neovim/comments/lwz8l7/comment/gpkueno/
+      " NOTE: this was provided by the nvim-lsp-ts-utils repo before it got
+      " archived
       nnoremap <buffer> <space>I :TSLspOrganize<CR>
     endif
   endif
