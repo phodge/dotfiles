@@ -306,7 +306,9 @@ if filereadable(s:plugpath)
     else
       call <SID>VendoredPlug('neovim/nvim-lspconfig-old')
     endif
-    call <SID>VendoredPlug('jose-elias-alvarez/null-ls.nvim')
+
+    " Note: this used to be jose-elias-alvarez/null-ls.nvim
+    call <SID>VendoredPlug('nvimtools/none-ls.nvim')
 
     " provides :TSLspImportCurrent, TSLspRenameFile, TSLspOrganize
     call <SID>VendoredPlug('jose-elias-alvarez/nvim-lsp-ts-utils')

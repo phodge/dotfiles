@@ -158,8 +158,8 @@ exports.init_null_ls = function(want_eslint_d)
     if not _has_client('null-ls') then
         local null_ls = require('null-ls')
 
-        -- TODO: discover more things we can do with null-ls:
-        -- https://github.com/jose-elias-alvarez/null-ls.nvim
+        -- TODO: discover more things we can do with none-ls (was null-ls):
+        -- https://github.com/nvimtools/none-ls.nvim
         local sources = {
             null_ls.builtins.formatting.prettier,
         }
