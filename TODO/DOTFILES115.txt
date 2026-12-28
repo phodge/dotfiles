@@ -1,0 +1,8 @@
+DOTFILES115 automate enable gnome extension
+
+I need to run `gnome-extensions enable peter-tweaks@mydots` to enable my extension, but first I have to install the symlink then log out and log in again.
+
+This requires:
+- set up something to run on next login
+- tell me that I need to log out and log in
+- set up something to disable the extension if we remove it
