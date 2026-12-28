@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.peter-tweaks"
+          path="/org/gnome/shell/extensions/peter-tweaks/">
+    <key name="add-workspace-label" type="as">
+      <default>[]</default>
+      <summary>Add a label to the current workspace</summary>
+      <description>
+        Keyboard shortcuts that open the label editor for the active workspace
+        while the overview is open. An empty list disables the action.
+      </description>
+    </key>
+    <key name="swap-workspace-left" type="as">
+      <default>[]</default>
+      <summary>Swap the current workspace with the one to its left</summary>
+      <description>
+        Keyboard shortcuts that swap the active workspace with its left
+        neighbour while the overview is open. An empty list disables the
+        action.
+      </description>
+    </key>
+    <key name="swap-workspace-right" type="as">
+      <default>[]</default>
+      <summary>Swap the current workspace with the one to its right</summary>
+      <description>
+        Keyboard shortcuts that swap the active workspace with its right
+        neighbour while the overview is open. An empty list disables the
+        action.
+      </description>
+    </key>
+  </schema>
+</schemalist>

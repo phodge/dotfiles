@@ -335,6 +335,29 @@ def ubuntu_workspaces_on_all_monitors():
 
 
 @section_ubuntu(enabled=allow_installing_stuff, quick=True)
+def ubuntu_gnome_shell_extensions():
+    gs_version = execute(['gnome-shell', '--version'], stdout=True)[1].decode()
+    if ' 46.' in gs_version:
+        mkdir('~/.local/share/gnome-shell/extensions')
+        symlink(
+            'gnome-shell/gnome-shell-46/peter-tweaks@mydots',
+            '~/.local/share/gnome-shell/extensions/peter-tweaks@mydots',
+        )
+        keybinds = {
+            'add-workspace-label': 'F2',
+            'swap-workspace-left': '<Super><Shift>Left',
+            'swap-workspace-right': '<Super><Shift>Right',
+        }
+        for name, combo in keybinds.items():
+            execute([
+                'dconf',
+                'write',
+                f'/org/gnome/shell/extensions/peter-tweaks/{name}',
+                f"['{combo}']",
+            ])
+
+
+@section_ubuntu(enabled=allow_installing_stuff, quick=True)
 def ubuntu_disable_tiling_assistant():
     if ubuntu_release_major() < 24:
         return

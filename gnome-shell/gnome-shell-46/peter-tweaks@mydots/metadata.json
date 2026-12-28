@@ -1,0 +1,8 @@
+{
+  "uuid": "peter-tweaks@mydots",
+  "name": "Peter Workspace Tweaks",
+  "description": "Reorder workspace previews, label workspaces, and hide sticky windows from overview thumbnails.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.peter-tweaks",
+  "url": "https://github.com/phodge/dotfiles"
+}

@@ -1,0 +1,56 @@
+.workspace-tweak-handle {
+    background-color: rgba(0, 0, 0, 0.48);
+    border-radius: 4px;
+    padding: 2px;
+    color: #ffffff;
+    opacity: 0.66;
+}
+
+.workspace-tweak-handle:hover,
+.workspace-tweak-handle:focus {
+    background-color: rgba(0, 0, 0, 0.8);
+    opacity: 1;
+}
+
+.workspace-tweak-label {
+    background-color: rgba(0, 0, 0, 0.68);
+    color: #ffffff;
+    border-radius: 7px;
+    padding: 1px 5px;
+    font-size: 9pt;
+    font-weight: 600;
+}
+
+.workspace-tweak-label:hover,
+.workspace-tweak-label:focus {
+    background-color: rgba(0, 0, 0, 0.88);
+}
+
+.workspace-tweak-label-empty {
+    font-family: serif;
+    opacity: 0.55;
+    padding: 0 4px;
+}
+
+.workspace-tweak-label-empty:hover,
+.workspace-tweak-label-empty:focus {
+    opacity: 1;
+}
+
+.workspace-tweak-label-entry {
+    background-color: rgba(30, 30, 30, 0.96);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 11pt;
+}
+
+.workspace-tweak-label-entry:focus {
+    border-color: rgba(255, 255, 255, 0.65);
+}
+
+.workspace-tweak-drop-marker {
+    background-color: #ffffff;
+    border-radius: 2px;
+}
